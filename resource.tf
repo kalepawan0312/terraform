@@ -12,7 +12,6 @@ resource "aws_s3_bucket" "s3" {
     bucket = "pawantech.space"
     tags = {
         Name = "pawan.tech.space"
-        
-    }
-}
+
+ }
 
